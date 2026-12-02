@@ -2,7 +2,7 @@
 
 **[Português abaixo](#português)** · **Live site: [carro-monte-carlo.vercel.app](https://carro-monte-carlo.vercel.app)** · **[Slides (PDF)](slides/Teaching_a_Car_to_Drive_with_Monte_Carlo.pdf)** · **[Demo video](docs/demo.mp4)**
 
-![The website: the agent driving, what it sees, and its Q-table](docs/images/single_model.png)
+[![Demo: the agent learning and driving (click for the full-quality video)](docs/demo.gif)](docs/demo.mp4)
 
 ## English
 
@@ -53,6 +53,8 @@ training or testing, the presented agent finishes the full lap on 43% of them an
 Details in [docs/RESULTS_models.md](docs/RESULTS_models.md).
 
 ### The website
+
+![The website: the agent driving, what it sees, and its Q-table](docs/images/single_model.png)
 
 The site replays pre-simulated runs and shows, at every decision, what the agent sees: the 96×96 image, the rows it
 scans, its state, the Q-values and the action it picks, plus the whole Q-table. You can switch between the six models
