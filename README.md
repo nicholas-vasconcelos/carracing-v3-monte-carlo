@@ -7,6 +7,7 @@
 ## English
 
 Final project of the **Reinforcement Learning** class, semester **2026.2**, taught by **Professor Rodrigo Luna**.
+Done by **Nicholas Vasconcelos** and **Daniel Teixeira**.
 
 The goal was to make a car drive in [Gymnasium's `CarRacing-v3`](https://gymnasium.farama.org/environments/box2d/car_racing/)
 using only **tabular** methods: no neural network. The agent reads a few rows of the 96×96 game image, turns them into
@@ -84,6 +85,7 @@ cd site && python -m http.server 8000     # then open http://localhost:8000
 ## Português
 
 Projeto final da disciplina de **Aprendizado por Reforço**, semestre **2026.2**, com o **Professor Rodrigo Luna**.
+Feito por **Nicholas Vasconcelos** e **Daniel Teixeira**.
 
 **[Site](https://carro-monte-carlo.vercel.app)** · **[Slides (PDF)](slides/Teaching_a_Car_to_Drive_with_Monte_Carlo.pdf)** · **[Vídeo de demonstração](docs/demo.mp4)**
 
