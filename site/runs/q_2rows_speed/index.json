@@ -1,0 +1,212 @@
+{
+ "agent": "q_2rows_speed",
+ "runs": [
+  {
+   "seed": 1000,
+   "test_track": true,
+   "outcome": "almost_lap",
+   "score": 770.3,
+   "score_fair": 481.8,
+   "lap": 0.9932,
+   "n_decisions": 540,
+   "n_tiles": 293
+  },
+  {
+   "seed": 1001,
+   "test_track": true,
+   "outcome": "lap",
+   "score": 802.0,
+   "score_fair": 408.2,
+   "lap": 1.0,
+   "n_decisions": 479,
+   "n_tiles": 312
+  },
+  {
+   "seed": 1002,
+   "test_track": true,
+   "outcome": "almost_lap",
+   "score": 725.1,
+   "score_fair": 410.5,
+   "lap": 0.96,
+   "n_decisions": 569,
+   "n_tiles": 275
+  },
+  {
+   "seed": 1003,
+   "test_track": true,
+   "outcome": "stuck",
+   "score": 219.5,
+   "score_fair": 221.7,
+   "lap": 0.3233,
+   "n_decisions": 243,
+   "n_tiles": 300
+  },
+  {
+   "seed": 1004,
+   "test_track": true,
+   "outcome": "stuck",
+   "score": 720.6,
+   "score_fair": 384.9,
+   "lap": 0.9329,
+   "n_decisions": 514,
+   "n_tiles": 298
+  },
+  {
+   "seed": 1005,
+   "test_track": true,
+   "outcome": "stuck",
+   "score": 696.2,
+   "score_fair": 325.2,
+   "lap": 0.9264,
+   "n_decisions": 560,
+   "n_tiles": 326
+  },
+  {
+   "seed": 1006,
+   "test_track": true,
+   "outcome": "almost_lap",
+   "score": 787.3,
+   "score_fair": 447.9,
+   "lap": 0.9964,
+   "n_decisions": 505,
+   "n_tiles": 280
+  },
+  {
+   "seed": 1007,
+   "test_track": true,
+   "outcome": "almost_lap",
+   "score": 731.6,
+   "score_fair": 351.6,
+   "lap": 0.9741,
+   "n_decisions": 590,
+   "n_tiles": 309
+  },
+  {
+   "seed": 1008,
+   "test_track": true,
+   "outcome": "stuck",
+   "score": 706.8,
+   "score_fair": 348.0,
+   "lap": 0.9367,
+   "n_decisions": 559,
+   "n_tiles": 316
+  },
+  {
+   "seed": 1009,
+   "test_track": true,
+   "outcome": "almost_lap",
+   "score": 754.5,
+   "score_fair": 456.9,
+   "lap": 0.9667,
+   "n_decisions": 512,
+   "n_tiles": 270
+  },
+  {
+   "seed": 5000,
+   "test_track": false,
+   "outcome": "stuck",
+   "score": 718.0,
+   "score_fair": 417.1,
+   "lap": 0.9273,
+   "n_decisions": 506,
+   "n_tiles": 289
+  },
+  {
+   "seed": 5001,
+   "test_track": false,
+   "outcome": "almost_lap",
+   "score": 753.5,
+   "score_fair": 441.5,
+   "lap": 0.9708,
+   "n_decisions": 525,
+   "n_tiles": 274
+  },
+  {
+   "seed": 5002,
+   "test_track": false,
+   "outcome": "almost_lap",
+   "score": 759.6,
+   "score_fair": 375.9,
+   "lap": 0.9969,
+   "n_decisions": 578,
+   "n_tiles": 327
+  },
+  {
+   "seed": 5003,
+   "test_track": false,
+   "outcome": "almost_lap",
+   "score": 766.5,
+   "score_fair": 417.2,
+   "lap": 0.9791,
+   "n_decisions": 514,
+   "n_tiles": 287
+  },
+  {
+   "seed": 5004,
+   "test_track": false,
+   "outcome": "almost_lap",
+   "score": 758.7,
+   "score_fair": 318.4,
+   "lap": 0.9882,
+   "n_decisions": 554,
+   "n_tiles": 254
+  },
+  {
+   "seed": 5005,
+   "test_track": false,
+   "outcome": "stuck",
+   "score": 432.8,
+   "score_fair": 403.3,
+   "lap": 0.5768,
+   "n_decisions": 343,
+   "n_tiles": 293
+  },
+  {
+   "seed": 5006,
+   "test_track": false,
+   "outcome": "stuck",
+   "score": 564.5,
+   "score_fair": 419.8,
+   "lap": 0.7815,
+   "n_decisions": 524,
+   "n_tiles": 270
+  },
+  {
+   "seed": 5007,
+   "test_track": false,
+   "outcome": "time_limit",
+   "score": 695.4,
+   "score_fair": 363.5,
+   "lap": 0.9386,
+   "n_decisions": 590,
+   "n_tiles": 277
+  },
+  {
+   "seed": 5008,
+   "test_track": false,
+   "outcome": "almost_lap",
+   "score": 765.4,
+   "score_fair": 422.8,
+   "lap": 0.9565,
+   "n_decisions": 458,
+   "n_tiles": 253
+  },
+  {
+   "seed": 5009,
+   "test_track": false,
+   "outcome": "stuck",
+   "score": 317.6,
+   "score_fair": 338.6,
+   "lap": 0.4406,
+   "n_decisions": 290,
+   "n_tiles": 286
+  }
+ ],
+ "stats": {
+  "n": 10,
+  "lap_rate": 0.0,
+  "lap_or_almost_rate": 0.5,
+  "mean_score": 653.2,
+  "mean_score_fair": 391.8
+ }
+}

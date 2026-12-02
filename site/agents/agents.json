@@ -1,0 +1,162 @@
+{
+ "agents": [
+  {
+   "id": "mc_2rows",
+   "label": {
+    "pt": "2L (Toda visita)",
+    "en": "2L (Every Visit)"
+   },
+   "short": {
+    "pt": "2L",
+    "en": "2L"
+   },
+   "method": "mc_every",
+   "n_states": 36,
+   "visited": 36,
+   "fair_test_mean": 628.5,
+   "six_seed_mean": 440,
+   "six_seed_std": 103,
+   "rows": [
+    60,
+    40
+   ],
+   "speed": false,
+   "seed": 0,
+   "episodes": 800,
+   "gamma": 0.99,
+   "default": false
+  },
+  {
+   "id": "mc_2rows_speed",
+   "label": {
+    "pt": "2L + Velocidade (Toda visita)",
+    "en": "2L + Speed (Every Visit)"
+   },
+   "short": {
+    "pt": "2L+V Toda",
+    "en": "2L+S Every"
+   },
+   "method": "mc_every",
+   "n_states": 108,
+   "visited": 98,
+   "fair_test_mean": 685.6,
+   "six_seed_mean": 563,
+   "six_seed_std": 73,
+   "rows": [
+    60,
+    40
+   ],
+   "speed": true,
+   "seed": 5,
+   "episodes": 400,
+   "gamma": 0.9,
+   "default": true
+  },
+  {
+   "id": "mc_2rows_speed_fv",
+   "label": {
+    "pt": "2L + Velocidade (Primeira visita)",
+    "en": "2L + Speed (First Visit)"
+   },
+   "short": {
+    "pt": "2L+V Primeira",
+    "en": "2L+S First"
+   },
+   "method": "mc_first",
+   "n_states": 108,
+   "visited": 108,
+   "fair_test_mean": 602.5,
+   "six_seed_mean": 487,
+   "six_seed_std": 75,
+   "rows": [
+    60,
+    40
+   ],
+   "speed": true,
+   "seed": 5,
+   "episodes": 800,
+   "gamma": 0.9,
+   "default": false
+  },
+  {
+   "id": "q_2rows_speed",
+   "label": {
+    "pt": "2L + Velocidade (Q-Learning)",
+    "en": "2L + Speed (Q-Learning)"
+   },
+   "short": {
+    "pt": "2L+V QL",
+    "en": "2L+S QL"
+   },
+   "method": "q_learning",
+   "n_states": 108,
+   "visited": 106,
+   "fair_test_mean": 383.7,
+   "six_seed_mean": 314,
+   "six_seed_std": 80,
+   "rows": [
+    60,
+    40
+   ],
+   "speed": true,
+   "seed": 1,
+   "episodes": 400,
+   "gamma": 0.9,
+   "default": false
+  },
+  {
+   "id": "mc_3rows",
+   "label": {
+    "pt": "3L (Toda visita)",
+    "en": "3L (Every Visit)"
+   },
+   "short": {
+    "pt": "3L",
+    "en": "3L"
+   },
+   "method": "mc_every",
+   "n_states": 216,
+   "visited": 174,
+   "fair_test_mean": 547.2,
+   "six_seed_mean": 291,
+   "six_seed_std": 209,
+   "rows": [
+    60,
+    40,
+    20
+   ],
+   "speed": false,
+   "seed": 5,
+   "episodes": 400,
+   "gamma": 0.99,
+   "default": false
+  },
+  {
+   "id": "mc_3rows_speed",
+   "label": {
+    "pt": "3L + Velocidade",
+    "en": "3L + Speed"
+   },
+   "short": {
+    "pt": "3L+V",
+    "en": "3L+S"
+   },
+   "method": "mc_every",
+   "n_states": 648,
+   "visited": 385,
+   "fair_test_mean": 743.2,
+   "six_seed_mean": 574,
+   "six_seed_std": 111,
+   "rows": [
+    60,
+    40,
+    20
+   ],
+   "speed": true,
+   "seed": 1,
+   "episodes": 400,
+   "gamma": 0.9,
+   "default": false
+  }
+ ]
+}
